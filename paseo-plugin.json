@@ -1,0 +1,10 @@
+{
+  "id": "deeprelay-usage",
+  "name": "DeepRelay",
+  "description": "Shows your DeepRelay plan and quota usage in Plan usage and the sidebar.",
+  "icon": "icon.png",
+  "media": ["assets/usage.png"],
+  "requirements": {
+    "paseo": ">=0.22.4"
+  }
+}
